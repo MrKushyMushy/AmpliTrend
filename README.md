@@ -1,0 +1,1 @@
+https://amplitrend.streamlit.app/
