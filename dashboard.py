@@ -38,7 +38,8 @@ st.markdown("""
 # 2. Setup the AI Brain
 nltk.download('vader_lexicon', quiet=True)
 analyzer = SentimentIntensityAnalyzer()
-API_KEY = "5f531ffea3b9445abe03d3b92f08cfc4"
+```python
+   API_KEY = st.secrets["NEWS_API_KEY"]
 
 # 3. Sidebar Control Panel using a isolated Form (Fixes input glitching)
 with st.sidebar:
